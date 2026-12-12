@@ -1,0 +1,16 @@
+[package]
+name = "sonorous"
+version = "0.0.0"
+edition = "2024"
+publish = false
+description = "Design specimen for a portable native audio I/O API. No audio implementation."
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"
+
+[lints.rustdoc]
+broken_intra_doc_links = "deny"
+private_intra_doc_links = "deny"
